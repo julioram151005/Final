@@ -13,7 +13,7 @@ public class Asignacion {
     private Student student_id;
     private Curso curso_id;
     public Asignacion(){
-    }
+    } 
 
     public int getAsigned_id() {
         return asigned_id;
